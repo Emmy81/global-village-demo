@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @theme {
-  --color-indigo: #1f2a5c;
-  --color-sun: #f2b134;
-  --color-mist: #eef0f6;
-  --font-head: "Bricolage Grotesque", sans-serif;
-  --font-sans: "Figtree", system-ui, sans-serif;
+  --color-stone: #edeae7;
+  --font-sans: "Inter", system-ui, sans-serif;
 }
+html { scroll-behavior: smooth; }
