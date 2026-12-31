@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-indigo: #1f2a5c;
+  --color-sun: #f2b134;
+  --color-mist: #eef0f6;
+  --font-head: "Bricolage Grotesque", sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+}
